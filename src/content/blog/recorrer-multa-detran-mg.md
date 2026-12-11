@@ -1,7 +1,8 @@
 ---
 title: "Recorrer multa Detran MG: passo a passo em Minas"
 description: "Como recorrer de multa do Detran-MG pelo Gov.br: defesa prévia, JARI e Cetran, prazos, documentos e o que muda se a multa for da prefeitura."
-pubDate: 2026-12-08
+pubDate: 2026-12-11
+revisadoEm: 2026-12-11
 keyword: "recorrer multa detran mg"
 cluster: multas
 tags: ["recorrer multa Detran MG", "recurso JARI Detran MG", "defesa prévia", "Cetran-MG", "Gov.br", "Uberlândia", "Settran"]

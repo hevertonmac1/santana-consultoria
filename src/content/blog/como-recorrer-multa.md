@@ -1,7 +1,8 @@
 ---
 title: "Como recorrer multa de trânsito: passo a passo"
 description: "Recebeu uma multa? Veja o passo a passo para recorrer: defesa prévia, JARI e Cetran, prazos, documentos e como protocolar no Detran-MG."
-pubDate: 2026-11-26
+pubDate: 2026-12-11
+revisadoEm: 2026-12-11
 keyword: "como recorrer multa"
 cluster: multas
 tags: ["recurso de multa", "defesa prévia", "JARI", "Cetran", "notificação de autuação", "Detran-MG"]
@@ -69,6 +70,8 @@ Nas multas de competência do Detran-MG, o pedido é digital. O Detran-MG inform
 6. **Anote o número do protocolo e guarde o comprovante de envio e todos os arquivos enviados.** Depois, acompanhe o resultado pelo portal.
 
 Se um advogado representar você, é preciso procuração assinada digitalmente pelo Gov.br. O Detran-MG lista os documentos exigidos em cada serviço.
+
+Para o guia completo do Detran-MG, com a diferença entre os canais em Minas e a parte de Uberlândia, leia [como recorrer multa no Detran-MG](/blog/recorrer-multa-detran-mg).
 
 ### Quais documentos separar?
 
