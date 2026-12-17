@@ -4,7 +4,7 @@ export const DEFAULT_OG_IMAGE = 'https://www.santanajuridico.com.br/escritorio-s
 export const WHATSAPP_NUMBER = '5534991692737';
 
 export const SITE_INFO = {
-  brandName: 'S2 Advogados — Santana Consultoria de Trânsito',
+  brandName: 'Santana Consultoria de Trânsito',
   attorneyName: 'Dra. Marcela Santana',
   oab: 'OAB/MG 220.180',
   phoneDisplay: '(34) 99169-2737',

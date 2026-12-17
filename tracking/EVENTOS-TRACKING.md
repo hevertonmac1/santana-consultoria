@@ -1,4 +1,4 @@
-# S2 Advogados — Medição (GA4 + GTM + Looker Studio)
+# Santana Consultoria de Trânsito — Medição (GA4 + GTM + Looker Studio)
 
 Atualizado em 26/11/2026.
 
@@ -6,8 +6,8 @@ Atualizado em 26/11/2026.
 
 | Item | Onde | Identificador |
 |---|---|---|
-| Propriedade GA4 | Conta Google Analytics "Hevertonmac", propriedade **S2 Advogados** | ID da propriedade 556764264 |
-| Fluxo de dados web | https://www.s2advogados.com.br | ID de métrica **G-E55ZQDWEB7** |
+| Propriedade GA4 | Conta Google Analytics "Hevertonmac", propriedade **Santana Consultoria de Trânsito** | ID da propriedade 556764264 |
+| Fluxo de dados web | https://www.santanajuridico.com.br | ID de métrica **G-E55ZQDWEB7** |
 | GTM | Conta "Marcela Advogada", contêiner www.s2advogados.com.br | GTM-TVP2DGX9 |
 | Script do site | `public/s2-tracking.js` (chamado em `src/layouts/Layout.astro`) | — |
 | Backup do contêiner importado | `tracking/gtm-s2-ga4-import.json` | — |
@@ -65,7 +65,7 @@ Os dados de dimensões personalizadas só aparecem nos relatórios a partir do m
 2. Fazer build e deploy do site para publicar `s2-tracking.js` e a chamada no Layout.
 3. Depois do primeiro clique real em WhatsApp: no GA4, Administrador > Exibição de dados > Eventos, marcar `whatsapp_click` como evento principal (estrela).
 4. Vincular o GA4 ao Google Ads (Administrador > Vínculos de produtos) para importar públicos e ver campanhas no GA4.
-5. Conectar o GA4 no Looker Studio (fonte de dados "Google Analytics" > propriedade S2 Advogados).
+5. Conectar o GA4 no Looker Studio (fonte de dados "Google Analytics" > propriedade Santana Consultoria de Trânsito).
 
 ## Ideias de painel (Looker Studio)
 

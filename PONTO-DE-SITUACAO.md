@@ -1,24 +1,22 @@
-# Santana & Advogados (S2Advogados) — Ponto de situação
+# Santana Consultoria de Trânsito — Ponto de situação (pasta S2Advogados)
 
 > Arquivo de "boot" para novas conversas e para agentes (Antigravity, Orca, Claude, Codex).
 
 ## O que é
-Site institucional e de conversão da **Santana & Advogados / Santana Consultoria** (Dra. Marcela Santana) — advocacia e consultoria jurídica especializada em Direito de Trânsito.
+Site institucional e de conversão da **Santana Consultoria de Trânsito** (Dra. Marcela Santana) — advocacia e consultoria jurídica especializada em Direito de Trânsito.
 
 **Stack:** Astro 7 (`astro@^7.2.6`) + Lucide Icons (`@lucide/astro`) + CSS customizado.
 **Repo:** `~/Projetos/S2Advogados` (`hevertonmac1/santana-consultoria`, deploy automático Vercel via `main`).
 
 ---
 
-## 🔁 Migração de domínio (16/12/2026) — alteração local, ainda não publicada
-- Domínio principal novo: `https://www.santanajuridico.com.br` (substitui `s2advogados.com.br`).
-- Alterados: `src/data/site.ts` (`SITE_URL`, `DEFAULT_OG_IMAGE`), `astro.config.mjs` (`site`), `public/robots.txt` (`Sitemap`).
-- DNS do domínio novo criado no Registro.br (A e CNAME da Vercel) e TXT do Search Console nos dois domínios. Em 17/12/2026: Search Console verificado nos dois domínios e Vercel com "Valid Configuration" no domínio novo (HTTPS no ar). Falta publicar pelo branch `main` e, na sequência, configurar os redirecionamentos 301.
-- **Só publicar depois do DNS "Valid Configuration" na Vercel.** Na mesma sentada: redirecionar 301 `s2advogados.com.br` e `www.s2advogados.com.br` para o domínio novo.
-- Não alterado de propósito: marca "S2 Advogados" em textos visíveis (títulos do blog, mensagem de WhatsApp, `brandName`).
-- Depois da virada: Search Console (sitemap + Mudança de endereço), GA4 (URL do fluxo), Google Ads (URLs finais e sitelinks), redes e perfil no Google.
-
----
+## 🔁 Migração de domínio — concluída em 17/12/2026
+- Domínio oficial: `https://www.santanajuridico.com.br` (commit 2509049 no `main`, publicado).
+- Vercel: `s2advogados.com.br` e `www.s2advogados.com.br` redirecionam com 301 para o domínio novo, mantendo o caminho e os parâmetros.
+- Search Console (hevertonmac@gmail.com): dois domínios verificados, sitemap novo processado (4 páginas) e Mudança de endereço enviada em 17/12/2026.
+- Nome único do escritório desde 17/12/2026: **Santana Consultoria de Trânsito** (site, blog, mensagens de WhatsApp e GA4). "S2" fica só em nomes internos (`s2_event`, tag do GTM, pasta, pacote).
+- GA4: nome da propriedade, do fluxo e URL atualizados em 17/12/2026.
+- Falta: links e nomes no Google Ads (campanhas pausadas), Perfil da Empresa no Google (sem acesso, pedir como Gerente), outros perfis do escritório, acompanhar indexação por 4 a 8 semanas e renovar `s2advogados.com.br` antes de 21/10/2027.
 
 ## 📌 Status Atual (26/11/2026)
 - **Endereço profissional atualizado:** `R. Manoel Serralha, 569 — Santa Mônica, Uberlândia/MG, 38408-246` no rodapé (`Footer.astro`) e no JSON-LD (`Layout.astro`).

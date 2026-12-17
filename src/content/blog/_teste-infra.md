@@ -1,6 +1,6 @@
 ---
 title: "Artigo de teste da estrutura do blog"
-description: "Documento técnico de validação do template de artigos, hierarquia tipográfica, tabelas, FAQ, CTA e dados estruturados do blog da S2 Advogados."
+description: "Documento técnico de validação do template de artigos, hierarquia tipográfica, tabelas, FAQ, CTA e dados estruturados do blog da Santana Consultoria de Trânsito."
 pubDate: 2026-11-26
 keyword: "teste infraestrutura blog"
 cluster: geral
