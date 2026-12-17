@@ -10,6 +10,16 @@ Site institucional e de conversão da **Santana & Advogados / Santana Consultori
 
 ---
 
+## 🔁 Migração de domínio (16/12/2026) — alteração local, ainda não publicada
+- Domínio principal novo: `https://www.santanajuridico.com.br` (substitui `s2advogados.com.br`).
+- Alterados: `src/data/site.ts` (`SITE_URL`, `DEFAULT_OG_IMAGE`), `astro.config.mjs` (`site`), `public/robots.txt` (`Sitemap`).
+- DNS do domínio novo criado no Registro.br (A e CNAME da Vercel) e TXT do Search Console nos dois domínios. Em 17/12/2026: Search Console verificado nos dois domínios e Vercel com "Valid Configuration" no domínio novo (HTTPS no ar). Falta publicar pelo branch `main` e, na sequência, configurar os redirecionamentos 301.
+- **Só publicar depois do DNS "Valid Configuration" na Vercel.** Na mesma sentada: redirecionar 301 `s2advogados.com.br` e `www.s2advogados.com.br` para o domínio novo.
+- Não alterado de propósito: marca "S2 Advogados" em textos visíveis (títulos do blog, mensagem de WhatsApp, `brandName`).
+- Depois da virada: Search Console (sitemap + Mudança de endereço), GA4 (URL do fluxo), Google Ads (URLs finais e sitelinks), redes e perfil no Google.
+
+---
+
 ## 📌 Status Atual (26/11/2026)
 - **Endereço profissional atualizado:** `R. Manoel Serralha, 569 — Santa Mônica, Uberlândia/MG, 38408-246` no rodapé (`Footer.astro`) e no JSON-LD (`Layout.astro`).
 - **Otimização de imagens (`astro:assets` + `sharp`):**

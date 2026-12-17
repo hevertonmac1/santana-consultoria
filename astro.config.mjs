@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://s2advogados.com.br',
+  site: 'https://www.santanajuridico.com.br',
   compressHTML: true,
   image: {
     service: {

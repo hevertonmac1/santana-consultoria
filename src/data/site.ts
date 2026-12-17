@@ -1,5 +1,5 @@
-export const SITE_URL = 'https://s2advogados.com.br';
-export const DEFAULT_OG_IMAGE = 'https://www.s2advogados.com.br/escritorio-santana.jpg';
+export const SITE_URL = 'https://www.santanajuridico.com.br';
+export const DEFAULT_OG_IMAGE = 'https://www.santanajuridico.com.br/escritorio-santana.jpg';
 
 export const WHATSAPP_NUMBER = '5534991692737';
 
